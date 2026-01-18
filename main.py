@@ -51,7 +51,7 @@ while True:
         
     choose = input("Are you want to play again? (y/n): ").lower()
     if choose != "y":
-        break
+        break  
 
 
 
